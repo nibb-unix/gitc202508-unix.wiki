@@ -6,7 +6,7 @@
   * Zoom　
     * https://zoom.us/
     * 講義はZoomウェビナーで配信されます。
-    * インストール・利用方法は[こちら(Zoomウェビナーについて)]()
+    * インストール・利用方法は[こちら(Zoomウェビナーについて)](https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/Zoom_setup.pdf)
     * **最新バージョンでの利用をお願いします。**
 
 ## 講義内で使用する解析用ソフトウェア
@@ -19,8 +19,8 @@
     * Excel, Numbers, LibreOffice, OpenOffice Calc など何を使用しても構いません。
 
   * 残りのソフトウェアを下記の記事に従ってインストールしてください
-    * [Mac]()
-    * [Windows]()
+    * [Mac](https://github.com/nibb-unix/gitc202508-unix/wiki/Mac_app)
+    * [Windows](https://github.com/nibb-unix/gitc202508-unix/wiki/Win_app)
 
 ## デュアルディスプレイの推奨
 * 本講習は一般的なノートPCでも受講いただけますが、下記の環境であるとより一層受講しやすくなります。
