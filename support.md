@@ -6,8 +6,10 @@
 
 ## UNIX 環境の構築に関する資料
 
-* [Mac UNIX環境構築ガイド]()
-* [Windows11 UNIX環境構築ガイド]()
+* [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/terminal.pdf)
+* [Windows11 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/WSL_win11.pdf)
+* [Windows10 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/WSL_win10.pdf)
+  * Windows 10 のサポートは2025年10月14日に終了します。Windows11の利用を推奨します。
 
 ## 解析用ソフトウェアを自身のPCにインストールする方法（R以外）
 * [[Mac|Mac_app]]
