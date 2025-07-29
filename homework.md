@@ -12,7 +12,7 @@
 1. UNIXの階層型ディレクトリの構造を理解する（テキスト p6-7 を参照）
 1. UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　（テキスト p8-9 を参照）
     * Macをお使いの場合は「ターミナル」(アプリケーション -> ユーティリティ) を起動して使います
-    * Windowsをお使いの場合は [Windows11 UNIX環境構築ガイド]() を参考のこと
+    * Windowsをお使いの場合は [Windows11 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/WSL_win11.pdf), [Windows10 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/WSL_win10.pdf) を参考のこと
 
       * $ は入力待ちプロンプトです。その後ろを入力して、リターンで実行します 
       * 返ってくる結果から、それぞれ何か行われているか考えてみてください
