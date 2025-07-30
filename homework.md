@@ -87,7 +87,7 @@ $$
 ## AI解析入門に関する宿題
 AI解析入門の講義において、Google Colab上での操作体験・実行を行います。Google Colabを使用できない場合は講師が実演する内容をご確認ください。
 
-0. [昨年度の講義テキスト(AI解析入門)]()を確認する
+0. [昨年度の講義テキスト(AI解析入門)](https://github.com/nibb-unix/gitc202502-unix/blob/main/textbook/8_AI.pdf)を確認する
     * 今年度の講義資料は現在準備中です。
 1. Googleアカウントをつくる
 2. [Google Colab](https://colab.research.google.com)にログインする
