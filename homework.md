@@ -6,11 +6,12 @@
 
 トレーニングコースでのほとんどの操作はUNIXのコマンドラインで行います。UNIXのコマンドラインに慣れていない方は、テキストの以下の部分に目を通し、基本的なコマンドは把握しておいて下さい。
 
-[UNIX基礎(予習用)]()
+[UNIX基礎(予習用)](https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/2025_unix_pre.pdf)
 
 1. 上のテキストに目を通す
-1. UNIXの階層型ディレクトリの構造を理解する（テキスト p6-7 を参照）
-1. UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　（テキスト p8-9 を参照）
+    * course00@bias5-login ~]$ や course00 などの記載は、使用する環境などにより大きく異なります。
+2. UNIXの階層型ディレクトリの構造を理解する（テキスト p6-7 を参照）
+3. UNIXのコマンド入力画面で、以下のコマンドを順に実行してみましょう　（テキスト p8-9 を参照）
     * Macをお使いの場合は「ターミナル」(アプリケーション -> ユーティリティ) を起動して使います
     * Windowsをお使いの場合は [Windows11 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/WSL_win11.pdf), [Windows10 UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/WSL_win10.pdf) を参考のこと
 
@@ -39,7 +40,7 @@ $ pwd
 
 コースではR初心者向けの講義を行います。Rについての前提知識は不要ですが、以下の手順を実行した上で参加して下さい。その際、必要に応じて予習用テキストを参照して下さい。
 
-[R入門（予習用）]()
+[R入門（予習用）](https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/R_intro.pdf)
 
 （まだの方は）あなたのマシンにRをインストールして下さい。
 + [http://www.r-project.org/](http://www.r-project.org/)にアクセスして、左のメニューからCRANを選び、日本のミラーサイトのどれかを選択してから、指示に従って自分のマシン向けのRをダウンロードしてインストールします。
@@ -86,10 +87,11 @@ $$
 ## AI解析入門に関する宿題
 AI解析入門の講義において、Google Colab上での操作体験・実行を行います。Google Colabを使用できない場合は講師が実演する内容をご確認ください。
 
-0. [講義テキスト(AI解析入門)]()を通読する
+0. [昨年度の講義テキスト(AI解析入門)]()を確認する
+    * 今年度の講義資料は現在準備中です。
 1. Googleアカウントをつくる
 2. [Google Colab](https://colab.research.google.com)にログインする
-3. [alexnet.ipynb]() のリンクをクリックし、[Download raw file]を選択することでダウンロードを行う
+3. [alexnet.ipynb](https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/alexnet.ipynb) のリンクをクリックし、[Download raw file]を選択することでダウンロードを行う
 4. [Google Colab](https://colab.research.google.com)にログインした状態で[ファイル] → [ノートブックをアップロード] を選択し、alexnet.ipynbをアップロードする
 5. [ランタイプ] → [ランタイプのタイプを変更] → [ハードウェアアクセラレータ]をCPUからGPUに変更して保存する
 6. コード左側の再生ボタンを押すか、shift+Enterを押してコードを実行してみる
