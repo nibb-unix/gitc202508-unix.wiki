@@ -35,7 +35,8 @@
 * [[クオリティコントロールとNGS基本ツール|]]
 * [[エディタとスクリプト|]]
 * [[UNIXによるテキストファイル処理|]]
-* [[AI解析入門|]]
+* [[AI解析入門|https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/8_AI.pdf]] (宿題もご確認ください)
+  * [alexnet.ipynb](https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/alexnet.ipynb) 演習で使用するファイル 詳細は[宿題](https://github.com/nibb-unix/gitc202508-unix/wiki/homework#ai解析入門に関する宿題)をご覧ください
 * [[おわりに|]]
 
 #### 講義資料補足
