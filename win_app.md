@@ -13,7 +13,7 @@ NGS解析入門で使用する各ソフトウェアを、Windows10,11 で使用�
 
 参考） https://learn.microsoft.com/ja-jp/windows/wsl/install
 
-以下、使用したディストリビューションは Ubuntu 24.04.2 LTS です。
+以下、使用したディストリビューションは Ubuntu 24.04.1 LTS です。
 
 0. WSLとWindowsのディレクトリ位置
 
