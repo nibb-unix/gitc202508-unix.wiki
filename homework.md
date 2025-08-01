@@ -90,7 +90,7 @@ AI解析入門の講義において、Google Colab上での操作体験・実行
 0. [講義テキスト(AI解析入門)](https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/8_AI.pdf)を確認する
 1. Googleアカウントをつくる
 2. [Google Colab](https://colab.research.google.com)にログインする
-3. [alexnet.ipynb](https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/alexnet.ipynb) のリンクをクリックし、[Download raw file]を選択することでダウンロードを行う
+3. (2025/08/01 alexnet.ipynbを修正し、alexnet2.ipynbをアップロードしました。こちらをご利用ください。)<br> [alexnet2.ipynb](https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/alexnet2.ipynb) のリンクをクリックし、[Download raw file]を選択することでダウンロードを行う
 4. [Google Colab](https://colab.research.google.com)にログインした状態で[ファイル] → [ノートブックをアップロード] を選択し、alexnet.ipynbをアップロードする
 5. [ランタイプ] → [ランタイプのタイプを変更] → [ハードウェアアクセラレータ]をCPUからGPUに変更して保存する
 6. コード左側の再生ボタンを押すか、shift+Enterを押してコードを実行してみる
