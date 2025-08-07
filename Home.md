@@ -24,24 +24,24 @@
 
 カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 #### 8/20分
-* [[演習環境への移動|]] (聴講生の方は1日目開始前までに必ず目を通してください。)
-* [[GITC概要|]]
-* [[UNIX基本コマンド|]]
-* [[R入門|]]
-* [[統計学入門|]]
+* [[演習環境への移動|https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/%E6%BC%94%E7%BF%92%E7%92%B0%E5%A2%83%E3%81%B8%E3%81%AE%E7%A7%BB%E5%8B%95.pdf]] (聴講生の方は1日目開始前までに必ず目を通してください。)
+* [[GITC概要|https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/0_intro.pdf]]
+* [[UNIX基本コマンド|https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/1_unix.pdf]]
+* [[R入門|https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/2_R.pdf]]
+* [[統計学入門|https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/3_statistics.pdf]]
   
 #### 8/21分
-* [[NGS基本データフォーマット|]]
-* [[クオリティコントロールとNGS基本ツール|]]
-* [[エディタとスクリプト|]]
-* [[UNIXによるテキストファイル処理|]]
+* [[NGS基本データフォーマット|https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/4_format.pdf]]
+* [[クオリティコントロールとNGS基本ツール|https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/5_NGS.pdf]]
+* [[エディタとスクリプト|https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/6_editor.pdf]]
+* [[UNIXによるテキストファイル処理|https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/7_text.pdf]]
 * [[AI解析入門|https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/8_AI.pdf]] (宿題もご確認ください)
   * alexnet.ipynb 演習で使用するファイル 詳細は[宿題](https://github.com/nibb-unix/gitc202508-unix/wiki/homework#ai解析入門に関する宿題)をご覧ください
   * 2025/08/01追記: alexnet.ipynbを更新し、[alexnet2.ipynb](https://github.com/nibb-unix/gitc202508-unix/blob/main/textbook/alexnet2.ipynb) をアップロードしました。こちらをご利用ください。
 * [[おわりに|]]
 
 #### 講義資料補足
-* [[macOSにおけるhomebrewの使い方|]]
+* [[macOSにおけるhomebrewの使い方|https://github.com/nibb-unix/gitc202508-unix/blob/main/documents/brew.pdf]]
 * [[ジョブ管理システムを介したジョブの実行|]]
 
 #### 講義資料、サンプルデータおよびZoomでの配信についての注意事項
@@ -54,7 +54,7 @@
 
 ## サンプルデータ
 
-* [[サンプルデータ|]]
+* [[サンプルデータ|https://www.nibb.ac.jp/gitc/dataset/gitc202508.html]]
 
 ## よくある質問
 * [[FAQ|FAQ]]
